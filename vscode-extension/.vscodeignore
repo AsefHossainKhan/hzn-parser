@@ -1,0 +1,8 @@
+.vscode-test/
+src/
+node_modules/
+out/maps/
+**/*.ts
+!out/**
+tsconfig.json
+.gitignore
